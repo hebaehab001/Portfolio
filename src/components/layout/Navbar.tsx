@@ -12,7 +12,7 @@ export default function Navbar() {
   ];
 
   return (
-    <nav className="sticky z-40 h-[10vh] top-5 left-[20%] w-[60%]">
+    <nav className="sticky z-40 h-[10vh] top-5 left-[10%] w-[80%]">
       <GlassEffect className="flex justify-around text-2xl">
         {navLinks.map((link, index) => (
           <Link key={index} href={link.href}>

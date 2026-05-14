@@ -3,7 +3,7 @@ import GlassEffect from '../ui/GlassEffect'
 
 export default function HeroSection() {
   return (
-      <main className="h-[90vh] flex gap-10 text-center w-full max-w-3xl flex-col items-center justify-center">
+      <main className="h-[90vh] flex gap-10 text-center w-full  flex-col items-center justify-center">
           <h1 className=" text-8xl font-bold leading-15 tracking-tight ">
               Heba Ehab
           </h1>

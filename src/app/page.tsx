@@ -1,10 +1,12 @@
 import AboutSection from "@/components/layout/AboutSection";
 import HeroSection from "@/components/layout/HeroSection";
+import SkillSection from "@/components/layout/SkillSection";
 export default function Home() {
   return (
-    <div className="flex flex-col items-center justify-center font-sans">
+    <div className="w-[80%] mx-auto flex flex-col items-center justify-center font-sans">
       <HeroSection/>
       <AboutSection/>
+      <SkillSection/>
     </div>
   );
 }
