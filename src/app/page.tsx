@@ -1,4 +1,5 @@
 import AboutSection from "@/components/layout/AboutSection";
+import ExperienceSection from "@/components/layout/ExperienceSection";
 import HeroSection from "@/components/layout/HeroSection";
 import SkillSection from "@/components/layout/SkillSection";
 export default function Home() {
@@ -7,6 +8,9 @@ export default function Home() {
       <HeroSection/>
       <AboutSection/>
       <SkillSection/>
+      <ExperienceSection/>
+      {/* <ProjectsSection/> */}
+      {/* <ContactSection/> */}
     </div>
   );
 }
