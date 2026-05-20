@@ -1,34 +1,36 @@
-import React from 'react'
+import React from "react";
+import portfolioData from "../../data.json";
+import SectionTitle from "../ui/SectionTitle";
+import GlassEffect from "../ui/GlassEffect";
 
 export default function ExperienceSection() {
-    const myExperience = [
-        {
-            company: 'Tech Company A',
-            role: 'Software Engineer',
-            duration: 'Jan 2020 - Present',
-            description: 'Worked on developing and maintaining web applications using React and Node.js.'
-        },
-        {
-            company: 'Tech Company B',
-            role: 'Frontend Developer',
-            duration: 'Jun 2018 - Dec 2019',
-            description: 'Focused on building responsive user interfaces and improving user experience.'
-        }
-    ];
-    return (
-        <div className="min-h-[80vh] flex gap-10 w-full  flex-col  justify-center">
-            <h2 className=" text-6xl font-bold leading-15 tracking-tight ">Experience</h2>
-            {myExperience.map((exp, index) => (
-                <div key={index} className="grid grid-cols-12 gap-5 w-full">
-                    <div className="col-span-9 ">
-                        <h3 className="text-2xl font-bold">{exp.role} - {exp.company}</h3>
-                        <p className="text-lg mt-2">{exp.description}</p>
-                    </div>
-                    <div className="col-span-3 text-right">
-                        <p className="text-xl text-gray-600"> • {exp.duration}</p>
-                    </div>
+  const myExperience = portfolioData.experience;
+  return (
+    <div id="experience" className="pt-[15vh] w-full">
+      <SectionTitle variant="teal">Experience</SectionTitle>
+      <div className="flex flex-col gap-5">
+        {myExperience.map((exp, index) => (
+          <GlassEffect
+            variant="teal"
+            key={index}
+            className="grid grid-cols-12 gap-5 group hover:shadow-sm  hover:shadow-white transition-shadow duration-300"
+          >
+            <div className="col-span-9 gap-2 flex flex-col">
+              <h3 className="text-2xl font-bold">{exp.role}</h3>
+              <div className="text-xl ml-6">
+                <p>- {exp.company}</p>
+                <div className="hidden group-hover:block text-lg">
+                  <p>- Description:</p>
+                  <p className="ml-6">{exp.description}</p>
                 </div>
-            ))}
-        </div>
-    )
+              </div>
+            </div>
+            <div className="col-span-3 text-right">
+              <p className="text-xl "> {exp.duration}</p>
+            </div>
+          </GlassEffect>
+        ))}
+      </div>
+    </div>
+  );
 }

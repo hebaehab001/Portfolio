@@ -1,0 +1,184 @@
+{
+  "about": {
+    "name": "Heba Ehab",
+    "title": "Software Engineer",
+    "bio": "I am a Software Engineer with a strong foundation in computer science principles, system design, and full-stack development. I am passionate about building scalable and efficient software solutions that solve real-world problems. With experience in various programming languages and frameworks, I am eager to contribute my skills and knowledge to create impactful applications.",
+    "cta": {
+      "resume": "Resume"
+    }
+  },
+  "projects": [
+    {
+      "id": 1,
+      "name": "Fresh Cart",
+      "image": "/FreshCart.jpg",
+      "technology": [
+        "Next.js",
+        "React.js",
+        "NextAuth",
+        "React Query",
+        "Context API",
+        "Axios",
+        "React Hook Form",
+        "Tailwind CSS",
+        "Shadcn UI"
+      ],
+      "description": [
+        "E-commerce platform built with modern technologies",
+        "Implemented user authentication and cart management",
+        "Responsive design with Tailwind CSS",
+        "Real-time updates with React Query"
+      ],
+      "repo": "https://github.com/hebaehab001/Fresh_Cart",
+      "live": "https://fresh-cart-seven-drab.vercel.app/",
+      "freelance": false,
+      "team": true
+    },
+    {
+      "id": 2,
+      "name": "Project 2",
+      "image": "/project2.jpg",
+      "technology": ["React", "TypeScript", "Node.js", "MongoDB"],
+      "description": [
+        "Full-stack application with real-time features",
+        "Backend API with Node.js and Express",
+        "Database management with MongoDB",
+        "Advanced state management"
+      ],
+      "repo": "https://github.com/hebaehab001/project2",
+      "live": "https://project2-demo.vercel.app/",
+      "freelance": true,
+      "team": true
+    },
+    {
+      "id": 3,
+      "name": "Project 3",
+      "image": "/project3.jpg",
+      "technology": ["Vue.js", "Firebase", "Tailwind CSS"],
+      "description": [
+        "Interactive dashboard application",
+        "Real-time data synchronization",
+        "Responsive UI design",
+        "Cloud-based infrastructure"
+      ],
+      "repo": "https://github.com/hebaehab001/project3",
+      "live": "https://project3-demo.vercel.app/",
+      "freelance": true,
+      "team": false
+    }
+  ],
+  "skills": [
+    {
+      "name": "frontend",
+      "subSkill": [
+        { "name": "HTML", "icon": "FaHtml5" },
+        { "name": "CSS", "icon": "FaCss3Alt" },
+        { "name": "JavaScript", "icon": "FaJsSquare" },
+        { "name": "TypeScript", "icon": "SiTypescript" },
+        { "name": "React", "icon": "FaReact" },
+        { "name": "Next.js", "icon": "SiNextdotjs" }
+      ]
+    },
+    {
+      "name": "UI Styling",
+      "subSkill": [
+        { "name": "Bootstrap", "icon": "FaBootstrap" },
+        { "name": "Tailwind CSS", "icon": "SiTailwindcss" },
+        { "name": "SASS", "icon": "FaSass" },
+        { "name": "Shadcn UI", "icon": "SiShadcnui" }
+      ]
+    },
+    {
+      "name": "backend",
+      "subSkill": [
+        { "name": "Node.js", "icon": "FaNode" },
+        { "name": "Express.js", "icon": "SiExpress" },
+        { "name": "GraphQl", "icon": "SiGraphql" }
+      ]
+    },
+    {
+      "name": "database",
+      "subSkill": [
+        { "name": "MongoDB", "icon": "SiMongodb" },
+        { "name": "MySQL", "icon": "SiMysql" }
+      ]
+    },
+    {
+      "name": "Programming Language",
+      "subSkill": [
+        { "name": "C++", "icon": "SiCplusplus" },
+        { "name": "Python", "icon": "FaPython" },
+        { "name": "Java", "icon": "FaJava" }
+      ]
+    },
+
+    {
+      "name": "tools",
+      "subSkill": [
+        { "name": "Git", "icon": "FaGitAlt" },
+        { "name": "GitHub", "icon": "FaGithub" },
+        { "name": "VScode", "icon": "VscVscode" },
+        { "name": "Postman", "icon": "SiPostman" }
+        
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "company": "AMIT Learning",
+      "role": "Junior Frontend Developer",
+      "duration": "Oct 2025 – Jan 2026",
+      "description": "Focused on building responsive user interfaces and improving user experience. Collaborated with design teams to implement pixel-perfect designs."
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "company": "Information Technology Institute (ITI)",
+      "role": "Full Stack Web Developmnent Using MEARN Track",
+      "duration": "Jul 2025 – Nov 2025",
+      "certificate": "https://drive.google.com/file/d/1tfJV3HbwMdrzxfzWGl2VZ1PnjUWQ3Ex4/view?usp=sharing",
+      "description": "Comprehensive course covering modern frontend development techniques and best practices."
+    },
+    {
+      "id": 2,
+      "company": "Route",
+      "role": "Frontend Developer",
+      "duration": "Mar 2025 – Sep 2025",
+      "certificate": "https://drive.google.com/file/d/13rO9dG31CAbuyI1EGjsa_nQesVFgp7LD/view?usp=sharing",
+      "description": "Comprehensive course covering modern frontend development techniques and best practices."
+    },
+    {
+      "id": 3,
+      "company": "EFE | AMIT Learning",
+      "role": "Full Stack Web Developmnent Using MEARN Track",
+      "duration": "Mar 2025 – May 2025",
+      "certificate": "https://drive.google.com/file/d/1kY2HObCMKNuqadGxLutq7NHfFR0-t7Ai/view?usp=sharing",
+      "description": "Comprehensive course covering modern frontend development techniques and best practices."
+    },
+    {
+      "id": 4,
+      "company": "Digital Egypt Pioneers Initiative (DEPI)  | EUI",
+      "role": "Software Development - Angular Frontend Web Developer",
+      "duration": "Apr 2024 – Oct 2024",
+      "certificate": "https://drive.google.com/file/d/1cD8dT1mGt4iZm3RH8KyADyNe6QDXg_kL/view?usp=sharing",
+      "description": "Comprehensive course covering modern frontend development techniques and best practices."
+    },
+    {
+      "id": 5,
+      "company": "SINOTHARWA company",
+      "role": "IT Internship",
+      "duration": "Aug 2022 – Sep 2022",
+      "description": "Comprehensive course covering modern frontend development techniques and best practices."
+    },
+    {
+      "id": 6,
+      "company": "Egypt FWD",
+      "role": "The Web Development Challenger track",
+      "duration": "Nov 2020",
+      "certificate": "https://drive.google.com/file/d/1MtPrnjTbtTOJrqfbRh1nn4_epk5z64CX/view?usp=sharing",
+      "description": "Comprehensive course covering modern frontend development techniques and best practices."
+    }
+  ]
+}

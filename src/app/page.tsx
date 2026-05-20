@@ -1,16 +1,17 @@
 import AboutSection from "@/components/layout/AboutSection";
+import CoursesSection from "@/components/layout/CoursesSection";
 import ExperienceSection from "@/components/layout/ExperienceSection";
-import HeroSection from "@/components/layout/HeroSection";
+import ProjectSection from "@/components/layout/ProjectSection";
 import SkillSection from "@/components/layout/SkillSection";
+
 export default function Home() {
   return (
-    <div className="w-[80%] mx-auto flex flex-col items-center justify-center font-sans">
-      <HeroSection/>
+    <div className="w-[80%] mx-auto flex flex-col items-center justify-center gap-10">
       <AboutSection/>
       <SkillSection/>
       <ExperienceSection/>
-      {/* <ProjectsSection/> */}
-      {/* <ContactSection/> */}
+      <CoursesSection/>
+      <ProjectSection/>
     </div>
   );
 }
