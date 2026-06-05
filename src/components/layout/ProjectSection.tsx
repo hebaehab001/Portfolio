@@ -10,7 +10,7 @@ import { FaGithub } from "react-icons/fa";
 export default function ProjectSection() {
   const projects = portfolioData.projects;
   return (
-    <div id="projects" className="pt-[15vh]">
+    <div id="projects" className="pt-[20vh]">
       <SectionTitle variant="blue">Projects</SectionTitle>
       <ul className="grid grid-cols-2 gap-5 w-full">
         {projects.map((project, index) => (

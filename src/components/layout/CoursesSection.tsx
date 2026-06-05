@@ -7,7 +7,7 @@ import Link from "next/link";
 export default function CoursesSection() {
   const courses = portfolioData.courses;
   return (
-    <div id="experience" className="pt-[5vh] w-full">
+    <div  className="pt-[3vh] w-full">
       <SectionTitle variant="teal">Courses & Internships</SectionTitle>
       <div className="flex flex-col gap-5">
         {courses.map((course, index) => (

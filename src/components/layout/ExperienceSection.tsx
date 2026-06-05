@@ -6,7 +6,7 @@ import GlassEffect from "../ui/GlassEffect";
 export default function ExperienceSection() {
   const myExperience = portfolioData.experience;
   return (
-    <div id="experience" className="pt-[15vh] w-full">
+    <div id="experience" className="pt-[20vh] w-full">
       <SectionTitle variant="teal">Experience</SectionTitle>
       <div className="flex flex-col gap-5">
         {myExperience.map((exp, index) => (

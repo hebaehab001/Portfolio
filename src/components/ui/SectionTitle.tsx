@@ -19,7 +19,7 @@ export default function SectionTitle({
         blue: "text-shadow-blue-500",
         teal: "text-shadow-teal-300",
     };
-    const baseStyles = `text-5xl font-semibold mb-8 capitalize text-white text-shadow-md`;
+    const baseStyles = `text-6xl font-semibold mb-10 text-center capitalize text-white text-shadow-md`;
     const combinedClasses = `${baseStyles} ${variantStyles[variant]} ${className}`.trim();
 
     return (

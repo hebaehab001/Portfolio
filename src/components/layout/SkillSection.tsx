@@ -7,7 +7,7 @@ import SectionTitle from "../ui/SectionTitle";
 export default function SkillSection() {
   const skills = portfolioData.skills;
   return (
-      <div id="skills" className="pt-[15vh]">
+      <div id="skills" className="pt-[20vh]">
       <SectionTitle variant="purple">Skills & technologies</SectionTitle>
       <div className="grid grid-cols-2 gap-5 w-full">
         {skills.map((skill, index) => (
