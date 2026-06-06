@@ -10,7 +10,7 @@ export default function AboutSection() {
       className="h-[85vh] pt-[15vh] text-center w-full flex flex-col gap-10 items-center justify-center"
     >
       <SpinStarName />
-      <p className="text-2xl max-w-6xl z-20">{about.bio}</p>
+      <p className="text-xl lg:text-2xl  max-w-6xl z-20">{about.bio}</p>
     </main>
   );
 }

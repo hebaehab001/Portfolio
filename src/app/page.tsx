@@ -6,7 +6,7 @@ import SkillSection from "@/components/layout/SkillSection";
 
 export default function Home() {
   return (
-    <div className="w-[80%] mx-auto flex flex-col items-center justify-center gap-10">
+    <div className="w-[80%] mx-auto flex flex-col items-center justify-center gap-10 relative">
       <AboutSection/>
       <SkillSection/>
       <ExperienceSection/>
