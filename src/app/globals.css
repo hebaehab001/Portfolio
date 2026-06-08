@@ -2,11 +2,6 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-/* Smooth scrolling for anchor links */
-html {
-  scroll-behavior: smooth;
-}
-
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
@@ -130,9 +125,10 @@ html {
     @apply bg-background text-foreground;
   }
   html {
-    @apply font-sans;
+    @apply font-sans transition-all duration-300 ease-in-out;
   }
 }
+
 
 /* StarLoader */
 .electron {
@@ -143,7 +139,6 @@ html {
   border: 0.3rem solid #013942;
   animation: revolve 10s linear infinite;
 }
-
 .electron1::before,
 .electron2::before,
 .electron3::before {
@@ -172,7 +167,6 @@ html {
 .electron3 {
   transform: rotate(280deg);
 }
-
 @theme {
   --animate-c-rotate: rotate 5s infinite;
 
@@ -230,4 +224,76 @@ html {
       left: 100%;
     }
   }
+}
+
+ @layer components {
+
+  /* Flex Utilities */
+  .flex-center {
+    @apply flex items-center justify-center;
+  }
+
+  /* Responsive Flex Directions */
+  .flex-responsive {
+    @apply flex flex-col md:flex-row items-center gap-4;
+  }
+  .flex-responsive-gap-2 {
+    @apply flex flex-col md:flex-row items-center gap-2;
+  }
+
+   /* Layout Grids */
+  .grid-responsive-2 {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-5 w-full;
+  }
+  .grid-responsive-3 {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 w-full;
+  }
+  .grid-responsive-4 {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 w-full;
+  }
+
+  /* Text Sizes - Responsive */
+  .text-responsive-xs {
+    @apply text-xs md:text-sm lg:text-base;
+  }
+  .text-responsive-sm {
+    @apply text-sm md:text-base lg:text-lg;
+  }
+  .text-responsive-base {
+    @apply text-base md:text-lg lg:text-xl;
+  }
+  .text-responsive-lg {
+    @apply text-lg md:text-xl lg:text-2xl;
+  }
+  .text-responsive-xl {
+    @apply text-xl md:text-2xl lg:text-3xl;
+  }
+  .text-responsive-2xl {
+    @apply text-2xl md:text-3xl lg:text-4xl;
+  }
+  .text-responsive-3xl {
+    @apply text-3xl md:text-4xl lg:text-5xl;
+  } 
+  .text-responsive-4xl {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+  } 
+
+  /* Section Padding */
+  .section-padding {
+    @apply pt-[15vh] lg:pt-[20vh];
+  }
+  .section-padding-sm {
+    @apply pt-[3vh];
+  }
+
+  /* Card & Hover Effects */
+  .card-hover {
+    @apply hover:shadow-sm hover:shadow-white transition-shadow duration-300;
+  }
+
+    /* Transition Effects */
+  .transition-hover {
+    @apply transition-opacity duration-200;
+  }
+
 }

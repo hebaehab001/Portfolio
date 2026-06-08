@@ -119,7 +119,6 @@
         { "name": "GitHub", "icon": "FaGithub" },
         { "name": "VScode", "icon": "VscVscode" },
         { "name": "Postman", "icon": "SiPostman" }
-        
       ]
     }
   ],
@@ -180,5 +179,21 @@
       "certificate": "https://drive.google.com/file/d/1MtPrnjTbtTOJrqfbRh1nn4_epk5z64CX/view?usp=sharing",
       "description": "Comprehensive course covering modern frontend development techniques and best practices."
     }
-  ]
+  ],
+  "contact": {
+    "description": "I'm always open to new opportunities, collaborations, or just a friendly chat. Feel free to reach out through any of the platforms below.",
+    "phone": "+20 101 776 9943",
+    "email": "hebaehab001@gmail.com",
+    "linkedin": {
+      "url": "https://www.linkedin.com/in/hebaehab001",
+      "username": "hebaehab001"
+    },
+    "github":{
+      "url": "https://github.com/hebaehab001",
+      "username": "hebaehab001"
+    },
+     "freelance": {
+      "description": "I am available for freelance projects and collaborations. If you have an idea or project in mind, feel free to reach out to discuss how we can work together."
+    }
+  }
 }

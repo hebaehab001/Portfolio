@@ -1,9 +1,8 @@
-import React from "react";
 
 export default function SpinStarName() {
   return (
-    <div className="flex justify-center items-center w-full relative ">
-      <h1 className="text-7xl lg:text-8xl font-extrabold mb-10 max-w-110 lg:max-w-130 relative text-shadow-cyan-600 text-shadow-md">
+    <div className="flex-center w-full relative ">
+      <h1 className="text-6xl md:text-7xl lg:text-8xl font-extrabold mb-10 max-w-110 lg:max-w-130 relative text-shadow-cyan-600 text-shadow-md">
         <span>Heba Ehab</span>
         <span className="hidden md:block absolute w-full left-0 top-0 z-20 text-center md:text-left whitespace-nowrap pointer-events-none select-none">
           He
@@ -15,7 +14,7 @@ export default function SpinStarName() {
           <span className="invisible">b</span>
         </span>
       </h1>
-      <div className="absolute left-1/2 -translate-x-1/2 -z-10 md:z-0 w-150  flex justify-center items-center animate-c-rotate ">
+      <div className="absolute left-1/2 -translate-x-1/2 -z-10 md:z-0 w-150 flex-center animate-c-rotate ">
         <div className="electron electron1 " />
         <div className="electron electron2 " />
         <div className="electron electron3 " />

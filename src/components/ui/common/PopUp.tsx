@@ -1,25 +1,19 @@
 "use client";
 
-import React, { ReactNode, useState, useEffect } from "react";
-import GlassEffect from "./GlassEffect";
+import { useState, useEffect } from "react";
+import GlassEffect from "../GlassEffect/GlassEffect";
 import { IoClose } from "react-icons/io5";
 import { createPortal } from "react-dom";
-
-type PopUpVariant = "primary" | "purple" | "blue" | "teal" | "cyan";
-interface PopUpProps {
-    className?: string;
-    children: ReactNode;
-    btnTitle: string;
-    btnFullWidth?: boolean;
-    variant?: PopUpVariant;
-    onClick?: (e: React.MouseEvent<HTMLDivElement>) => void;
-}
+import GlassButton from "../GlassEffect/GlassButton";
+import { PopUpProps } from "@/types/modals";
 
 export default function PopUp({
     className = "",
     children,
     btnTitle = "",
     btnFullWidth = false,
+    btnClassName = "",
+    responseive = false,
     variant = "primary",
     onClick,
     ...props
@@ -31,6 +25,16 @@ export default function PopUp({
         // eslint-disable-next-line react-hooks/set-state-in-effect
         setMounted(true);
     }, []);
+
+    useEffect(() => {
+        const handleEscape = (e: KeyboardEvent) => {
+            if (e.key === "Escape" && PopUpState) {
+                setPopUpState(false);
+            }
+        };
+        window.addEventListener("keydown", handleEscape);
+        return () => window.removeEventListener("keydown", handleEscape);
+    }, [PopUpState]);
 
     function handleTriggerPopUp() {
         setPopUpState(!PopUpState);
@@ -48,13 +52,14 @@ export default function PopUp({
                 {...props}
             >
                 <div className="flex justify-end w-full mb-6">
-                    <GlassEffect
+                    <GlassButton
                         onClick={handleTriggerPopUp}
                         variant={variant}
-                        className="flex items-center justify-center w-max py-3 px-2 before:rounded-xl rounded-xl cursor-pointer hover:opacity-80 transition-opacity"
+                        size="sm"
+                        className="flex-center"
                     >
                         <IoClose className="size-6" />
-                    </GlassEffect>
+                    </GlassButton>
                 </div>
                 <div className="w-full">{children}</div>
             </GlassEffect>
@@ -63,13 +68,15 @@ export default function PopUp({
 
     return (
         <div className={className}>
-            <GlassEffect
+            <GlassButton
                 onClick={handleTriggerPopUp}
                 variant={variant}
-                className={` h-max cursor-pointer py-2 text-md text-center ${btnFullWidth ? "w-full" : "md:w-max"}`}
+                responseive={responseive}
+                fullWidth={btnFullWidth}
+                className={btnClassName}
             >
                 {btnTitle}
-            </GlassEffect>
+            </GlassButton>
             {mounted && createPortal(modalContent, document.body)}
         </div>
     );

@@ -1,25 +1,21 @@
-import React from 'react'
-import { ReactNode } from "react";
+import { ColorVariant } from "@/types/Common";
+import { SectionTitleProps } from "@/types/modals";
 
-type SectionTitleVariant = "primary" | "purple" | "blue" | "teal";
-interface SectionTitleProps {
-    className?: string;
-    children: ReactNode;
-    variant?: SectionTitleVariant;
-}
 export default function SectionTitle({ 
     className = "",
     children,
     variant = "primary",
     ...props }: SectionTitleProps) {
 
-    const variantStyles: Record<SectionTitleVariant, string> = {
+    const variantStyles: Record<ColorVariant, string> = {
         primary: "text-shadow-white",
         purple: "text-shadow-purple-500",
         blue: "text-shadow-blue-500",
         teal: "text-shadow-teal-300",
+        violet: "text-shadow-violet-500",
+        cyan: "text-shadow-cyan-600"
     };
-    const baseStyles = `text-4xl md:text-5xl lg:text-6xl font-semibold mb-5 lg:mb-10 text-center capitalize text-white text-shadow-md`;
+    const baseStyles = `text-responsive-4xl font-semibold mb-5 lg:mb-10 text-center capitalize text-white text-shadow-md`;
     const combinedClasses = `${baseStyles} ${variantStyles[variant]} ${className}`.trim();
 
     return (

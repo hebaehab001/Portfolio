@@ -1,10 +1,11 @@
 "use client";
 
-import React, { useState } from "react";
-import GlassEffect from "../ui/GlassEffect";
+import { useState } from "react";
 import Link from "next/link";
 import { IoMenu } from "react-icons/io5";
-import ResumeButton from "../ui/ResumeButton";
+import ResumeButton from "../ui/modals/ResumeButton";
+import GlassButton from "../ui/GlassEffect/GlassButton";
+import GlassCard from "../ui/GlassEffect/GlassCard";
 
 const navLinks = [
   { href: "/", label: "About" },
@@ -24,24 +25,26 @@ export default function Navbar() {
   return (
     <nav className="sticky z-30 top-5 left-[10%] w-[80%]">
       {menuState ? (
-        <GlassEffect
+        <GlassCard
           variant="cyan"
-          className=" h-[95vh] absolute top-0 flex flex-col justify-between items-center px-10 py-10 z-40 text-2xl "
+          className=" h-[95vh] absolute top-0 flex items-center justify-between flex-col p-10 z-40 text-xl "
         >
           <div className="flex justify-between w-full">
-            <GlassEffect
+            <GlassButton
               variant="cyan"
-              className="w-max py-2 px-3 before:rounded-xl rounded-xl text-shadow-cyan-600 text-shadow-md "
+              size="sm"
+              className="text-shadow-cyan-600 text-shadow-md text-2xl"
             >
               H
-            </GlassEffect>
-            <GlassEffect
+            </GlassButton>
+            <GlassButton
               onClick={handleTriggerMenu}
               variant="cyan"
-              className=" flex  items-center justify-center w-max py-3 px-2 before:rounded-xl rounded-xl"
+              size="sm"
+              className="flex-center py-3 px-2"
             >
-              <IoMenu className="size-6.5" />
-            </GlassEffect>
+              <IoMenu className="size-5" />
+            </GlassButton>
           </div>
           <div className="gap-10 flex flex-col items-center">
             {navLinks.map((link, index) => (
@@ -55,19 +58,20 @@ export default function Navbar() {
               </Link>
             ))}
           </div>
-          <ResumeButton/>
-        </GlassEffect>
+          <ResumeButton fullWidth />
+        </GlassCard>
       ) : (
-        <GlassEffect
+        <GlassCard
           variant="cyan"
           className="flex justify-between items-center px-10 py-2 lg:py-4 z-40 text-2xl "
         >
-          <GlassEffect
-            variant="cyan"
-            className="w-max py-2 px-3 before:rounded-xl rounded-xl text-shadow-cyan-600 text-shadow-md "
-          >
-            H
-          </GlassEffect>
+            <GlassButton
+              variant="cyan"
+              size="sm"
+              className="text-shadow-cyan-600 text-shadow-md text-2xl"
+            >
+              H
+            </GlassButton>
           <div className="gap-10 hidden lg:flex">
             {navLinks.map((link, index) => (
               <Link
@@ -80,13 +84,14 @@ export default function Navbar() {
             ))}
           </div>
             <ResumeButton className="hidden lg:flex w-max" />
-          <GlassEffect
+          <GlassButton
             onClick={handleTriggerMenu}
-            className=" flex lg:hidden items-center justify-center w-max py-3 px-2 before:rounded-xl rounded-xl"
+            size="sm"
+              className="flex-center lg:hidden py-4 px-2"
           >
-            <IoMenu className="size-6.5" />
-          </GlassEffect>
-        </GlassEffect>
+            <IoMenu className="size-5" />
+          </GlassButton>
+        </GlassCard>
       )}
     </nav>
   );
