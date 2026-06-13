@@ -7,16 +7,19 @@ import { downloadResume } from "@/lib/downloadHandler";
 import GlassButton from "../GlassEffect/GlassButton";
 import { GlassButtonProps } from "@/types/GlassEffect";
 
-export default function ResumeButton(
-  { variant = "primary",
+export default function ResumeButton({
+  variant = "primary",
   onClick,
   className = "",
   size = "md",
   fullWidth = false,
-  responseive = false,
+  responsive = false,
   disabled = false,
-  ...props }: GlassButtonProps) {
-  const [downloadState, setDownloadState] = useState<"idle" | "loading" | "success" | "error">("idle");
+  ...props
+}: GlassButtonProps) {
+  const [downloadState, setDownloadState] = useState<
+    "idle" | "loading" | "success" | "error"
+  >("idle");
 
   async function handleResumeDownload() {
     setDownloadState("loading");
@@ -65,9 +68,10 @@ export default function ResumeButton(
     <GlassButton
       onClick={handleResumeDownload}
       variant="cyan"
-      responseive={responseive}
+      responsive={responsive}
       fullWidth={fullWidth}
-      className={`text-2xl flex-center gap-2 ${downloadState === "loading" ? "opacity-75" : ""} ${className}`}>
+      className={`text-2xl flex-center gap-2 ${downloadState === "loading" ? "opacity-75" : ""} ${className}`}
+    >
       {getButtonIcon()} {getButtonText()}
     </GlassButton>
   );

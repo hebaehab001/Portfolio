@@ -1,19 +1,30 @@
-import React, { ReactNode} from "react";
+import React, { ReactNode } from "react";
 import { ColorVariant } from "./Common";
 
-export interface PopUpProps {
-  className?: string;
+export interface PopUpProps extends React.HTMLAttributes<HTMLDivElement> {
   children: ReactNode;
   btnTitle: string;
+  cardTitle?: string;
   btnFullWidth?: boolean;
   btnClassName?: string;
-  responseive?: boolean;
+  responsive?: boolean;
   variant?: ColorVariant;
-  onClick?: (e: React.MouseEvent<HTMLDivElement>) => void;
+}
+export interface PopUpDetailsProps extends React.HTMLAttributes<HTMLDivElement> {
+  data: {
+    description?: string[];
+    technologies?: string[];
+    [key: string]: any;
+  };
+  variant?: ColorVariant;
 }
 
-export interface SectionTitleProps {
-  className?: string;
+export interface PopUpHeadingsProps extends React.HTMLAttributes<HTMLHeadingElement> {
+  children: ReactNode;
+  variant?: ColorVariant;
+}
+
+export interface SectionTitleProps extends React.HTMLAttributes<HTMLHeadingElement> {
   children: ReactNode;
   variant?: ColorVariant;
 }

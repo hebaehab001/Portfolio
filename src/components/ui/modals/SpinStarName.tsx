@@ -1,4 +1,3 @@
-
 export default function SpinStarName() {
   return (
     <div className="flex-center w-full relative ">
@@ -6,8 +5,7 @@ export default function SpinStarName() {
         <span>Heba Ehab</span>
         <span className="hidden md:block absolute w-full left-0 top-0 z-20 text-center md:text-left whitespace-nowrap pointer-events-none select-none">
           He
-          <span className="invisible">b</span>
-          a
+          <span className="invisible">b</span>a
           <span className="invisible">{"\u00A0"}</span>
           <span className="invisible">E</span>
           ha

@@ -12,59 +12,65 @@
       "id": 1,
       "name": "Fresh Cart",
       "image": "/FreshCart.jpg",
-      "technology": [
-        "Next.js",
-        "React.js",
-        "NextAuth",
-        "React Query",
-        "Context API",
-        "Axios",
-        "React Hook Form",
-        "Tailwind CSS",
-        "Shadcn UI"
-      ],
-      "description": [
-        "E-commerce platform built with modern technologies",
-        "Implemented user authentication and cart management",
-        "Responsive design with Tailwind CSS",
-        "Real-time updates with React Query"
-      ],
-      "repo": "https://github.com/hebaehab001/Fresh_Cart",
-      "live": "https://fresh-cart-seven-drab.vercel.app/",
-      "freelance": false,
-      "team": true
+      "moreDetails": {
+        "technology": [
+          "Next.js",
+          "React.js",
+          "NextAuth",
+          "React Query",
+          "Context API",
+          "Axios",
+          "React Hook Form",
+          "Tailwind CSS",
+          "Shadcn UI"
+        ],
+        "description": [
+          "E-commerce platform built with modern technologies",
+          "Implemented user authentication and cart management",
+          "Responsive design with Tailwind CSS",
+          "Real-time updates with React Query"
+        ],
+        "freelance": false,
+        "team": true,
+        "repo": "https://github.com/hebaehab001/Fresh_Cart",
+        "live": "https://fresh-cart-seven-drab.vercel.app/"
+      }
     },
     {
       "id": 2,
       "name": "Project 2",
-      "image": "/project2.jpg",
-      "technology": ["React", "TypeScript", "Node.js", "MongoDB"],
-      "description": [
-        "Full-stack application with real-time features",
-        "Backend API with Node.js and Express",
-        "Database management with MongoDB",
-        "Advanced state management"
-      ],
-      "repo": "https://github.com/hebaehab001/project2",
-      "live": "https://project2-demo.vercel.app/",
-      "freelance": true,
-      "team": true
+      "image": "/FreshCart.jpg",
+      "moreDetails": {
+        "technology": ["React", "TypeScript", "Node.js", "MongoDB"],
+        "description": [
+          "Full-stack application with real-time features",
+          "Backend API with Node.js and Express",
+          "Database management with MongoDB",
+          "Advanced state management"
+        ],
+        "freelance": true,
+        "team": true,
+        "repo": "https://github.com/hebaehab001/project2",
+        "live": "https://project2-demo.vercel.app/"
+      }
     },
     {
       "id": 3,
       "name": "Project 3",
-      "image": "/project3.jpg",
-      "technology": ["Vue.js", "Firebase", "Tailwind CSS"],
-      "description": [
-        "Interactive dashboard application",
-        "Real-time data synchronization",
-        "Responsive UI design",
-        "Cloud-based infrastructure"
-      ],
-      "repo": "https://github.com/hebaehab001/project3",
-      "live": "https://project3-demo.vercel.app/",
-      "freelance": true,
-      "team": false
+      "image": "/FreshCart.jpg",
+      "moreDetails": {
+        "technology": ["Vue.js", "Firebase", "Tailwind CSS"],
+        "description": [
+          "Interactive dashboard application",
+          "Real-time data synchronization",
+          "Responsive UI design",
+          "Cloud-based infrastructure"
+        ],
+        "freelance": true,
+        "team": false,
+        "repo": "https://github.com/hebaehab001/project3",
+        "live": "https://project3-demo.vercel.app/"
+      }
     }
   ],
   "skills": [
@@ -125,59 +131,94 @@
   "experience": [
     {
       "id": 1,
+      "companyImage": "/company/AMIT.png",
       "company": "AMIT Learning",
       "role": "Junior Frontend Developer",
       "duration": "Oct 2025 – Jan 2026",
-      "description": "Focused on building responsive user interfaces and improving user experience. Collaborated with design teams to implement pixel-perfect designs."
+      "moreDetails": {
+        "description": [
+          "Focused on building responsive user interfaces and improving user experience. Collaborated with design teams to implement pixel-perfect designs."
+        ]
+      }
     }
   ],
   "courses": [
     {
       "id": 1,
+      "companyImage": "/company/ITI.jpg",
       "company": "Information Technology Institute (ITI)",
       "role": "Full Stack Web Developmnent Using MEARN Track",
       "duration": "Jul 2025 – Nov 2025",
       "certificate": "https://drive.google.com/file/d/1tfJV3HbwMdrzxfzWGl2VZ1PnjUWQ3Ex4/view?usp=sharing",
-      "description": "Comprehensive course covering modern frontend development techniques and best practices."
+      "moreDetails": {
+        "description": [
+          "Comprehensive course covering modern frontend development techniques and best practices."
+        ]
+      }
     },
     {
       "id": 2,
+      "companyImage": "/company/Route.jpg",
       "company": "Route",
       "role": "Frontend Developer",
       "duration": "Mar 2025 – Sep 2025",
       "certificate": "https://drive.google.com/file/d/13rO9dG31CAbuyI1EGjsa_nQesVFgp7LD/view?usp=sharing",
-      "description": "Comprehensive course covering modern frontend development techniques and best practices."
+      "moreDetails": {
+        "description": [
+          "Comprehensive course covering modern frontend development techniques and best practices."
+        ]
+      }
     },
     {
       "id": 3,
+      "companyImage": "/company/EFE&AMIT.png",
       "company": "EFE | AMIT Learning",
       "role": "Full Stack Web Developmnent Using MEARN Track",
       "duration": "Mar 2025 – May 2025",
       "certificate": "https://drive.google.com/file/d/1kY2HObCMKNuqadGxLutq7NHfFR0-t7Ai/view?usp=sharing",
-      "description": "Comprehensive course covering modern frontend development techniques and best practices."
+      "moreDetails": {
+        "description": [
+          "Comprehensive course covering modern frontend development techniques and best practices."
+        ]
+      }
     },
     {
       "id": 4,
+      "companyImage": "/company/DEPI.png",
       "company": "Digital Egypt Pioneers Initiative (DEPI)  | EUI",
       "role": "Software Development - Angular Frontend Web Developer",
       "duration": "Apr 2024 – Oct 2024",
       "certificate": "https://drive.google.com/file/d/1cD8dT1mGt4iZm3RH8KyADyNe6QDXg_kL/view?usp=sharing",
-      "description": "Comprehensive course covering modern frontend development techniques and best practices."
+      "moreDetails": {
+        "description": [
+          "Comprehensive course covering modern frontend development techniques and best practices."
+        ]
+      }
     },
     {
       "id": 5,
+      "companyImage": "/company/SINOTHARWA.png",
       "company": "SINOTHARWA company",
       "role": "IT Internship",
       "duration": "Aug 2022 – Sep 2022",
-      "description": "Comprehensive course covering modern frontend development techniques and best practices."
+      "moreDetails": {
+        "description": [
+          "Comprehensive course covering modern frontend development techniques and best practices."
+        ]
+      }
     },
     {
       "id": 6,
+      "companyImage": "/company/EgyptFWD.png",
       "company": "Egypt FWD",
       "role": "The Web Development Challenger track",
       "duration": "Nov 2020",
       "certificate": "https://drive.google.com/file/d/1MtPrnjTbtTOJrqfbRh1nn4_epk5z64CX/view?usp=sharing",
-      "description": "Comprehensive course covering modern frontend development techniques and best practices."
+      "moreDetails": {
+        "description": [
+          "Comprehensive course covering modern frontend development techniques and best practices."
+        ]
+      }
     }
   ],
   "contact": {
@@ -188,11 +229,11 @@
       "url": "https://www.linkedin.com/in/hebaehab001",
       "username": "hebaehab001"
     },
-    "github":{
+    "github": {
       "url": "https://github.com/hebaehab001",
       "username": "hebaehab001"
     },
-     "freelance": {
+    "freelance": {
       "description": "I am available for freelance projects and collaborations. If you have an idea or project in mind, feel free to reach out to discuss how we can work together."
     }
   }

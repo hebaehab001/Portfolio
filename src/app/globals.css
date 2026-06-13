@@ -226,74 +226,121 @@
   }
 }
 
- @layer components {
+ 
 
   /* Flex Utilities */
-  .flex-center {
+  @utility flex-center {
     @apply flex items-center justify-center;
   }
 
   /* Responsive Flex Directions */
-  .flex-responsive {
+  @utility flex-responsive {
     @apply flex flex-col md:flex-row items-center gap-4;
   }
-  .flex-responsive-gap-2 {
+  @utility flex-responsive-gap-2 {
     @apply flex flex-col md:flex-row items-center gap-2;
   }
 
    /* Layout Grids */
-  .grid-responsive-2 {
+  @utility grid-responsive-2 {
     @apply grid grid-cols-1 md:grid-cols-2 gap-5 w-full;
   }
-  .grid-responsive-3 {
+  @utility grid-responsive-3 {
     @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 w-full;
   }
-  .grid-responsive-4 {
+  @utility grid-responsive-4 {
     @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 w-full;
   }
 
   /* Text Sizes - Responsive */
-  .text-responsive-xs {
+  @utility text-responsive-xs {
     @apply text-xs md:text-sm lg:text-base;
   }
-  .text-responsive-sm {
+  @utility text-responsive-sm {
     @apply text-sm md:text-base lg:text-lg;
   }
-  .text-responsive-base {
+  @utility text-responsive-base {
     @apply text-base md:text-lg lg:text-xl;
   }
-  .text-responsive-lg {
+  @utility text-responsive-lg {
     @apply text-lg md:text-xl lg:text-2xl;
   }
-  .text-responsive-xl {
+  @utility text-responsive-xl {
     @apply text-xl md:text-2xl lg:text-3xl;
   }
-  .text-responsive-2xl {
+  @utility text-responsive-2xl {
     @apply text-2xl md:text-3xl lg:text-4xl;
   }
-  .text-responsive-3xl {
+  @utility text-responsive-3xl {
     @apply text-3xl md:text-4xl lg:text-5xl;
   } 
-  .text-responsive-4xl {
+  @utility text-responsive-4xl {
     @apply text-4xl md:text-5xl lg:text-6xl;
   } 
 
   /* Section Padding */
-  .section-padding {
+  @utility section-padding {
     @apply pt-[15vh] lg:pt-[20vh];
   }
-  .section-padding-sm {
+  @utility section-padding-sm {
     @apply pt-[3vh];
   }
 
   /* Card & Hover Effects */
-  .card-hover {
+  @utility card-hover {
     @apply hover:shadow-sm hover:shadow-white transition-shadow duration-300;
   }
-
-    /* Transition Effects */
-  .transition-hover {
-    @apply transition-opacity duration-200;
+  @utility card-interactive {
+    @apply card-hover cursor-pointer;
   }
 
-}
+  /* Rounded Styles */
+  @utility rounded-glass {
+    @apply before:rounded-xl rounded-xl;
+  }
+
+  /* Button Styles */
+  @utility btn-base {
+    @apply flex-center gap-2 w-max cursor-pointer py-2;
+  }
+  @utility btn-sm {
+    @apply flex-center gap-2 w-max cursor-pointer py-2 px-3 text-sm;
+  }
+  @utility btn-md {
+    @apply flex-center gap-2 w-max cursor-pointer py-2 px-4 text-base;
+  }
+  @utility btn-lg {
+    @apply flex-center gap-2 w-max cursor-pointer py-3 px-6 text-lg;
+  }
+
+  /* Opacity Effects */
+  @utility hover-opacity {
+    @apply hover:opacity-80 transition-smooth;
+  }
+  @utility transition-smooth {
+    @apply transition-all duration-300 ease-in-out;
+  }
+
+  /* Spacing Utilities */
+  @utility spacing-sm {
+    @apply p-4;
+  }
+  @utility spacing-md {
+    @apply p-6;
+  }
+  @utility spacing-lg {
+    @apply p-10;
+  }
+
+  /* Text Alignment Responsive */
+  @utility text-center-md {
+    @apply text-center md:text-left;
+  }
+  @utility text-center-lg {
+    @apply text-center lg:text-right;
+  }
+
+  /* Transition Effects */
+  @utility transition-hover {
+    @apply transition-opacity duration-200;
+  }

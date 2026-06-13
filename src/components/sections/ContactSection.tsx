@@ -1,12 +1,10 @@
 import SectionTitle from "../ui/modals/SectionTitle";
-import portfolioData from "../../data.json";
 import Link from "next/link";
 import GlassCard from "../ui/GlassEffect/GlassCard";
 
-export default function ContactSection() {
-  const contact = portfolioData.contact;
+export default function ContactSection({ contact }) {
   return (
-    <div id="contacts" className="section-padding pb-10">
+    <section id="contacts" className="section-padding pb-10">
       <SectionTitle variant="violet">Get in Touch</SectionTitle>
       <p className="text-responsive-lg text-center max-w-3xl mx-auto">
         {contact.description}
@@ -15,6 +13,7 @@ export default function ContactSection() {
         <a
           href={"tel:" + contact.phone}
           className="col-span-1 block w-full h-full"
+          aria-label={`Call ${contact.phone}`}
         >
           <GlassCard variant="violet" className="h-full">
             <h3 className="text-xl  capitalize font-bold mb-2">Phone</h3>
@@ -24,6 +23,7 @@ export default function ContactSection() {
         <a
           href={"mailto:" + contact.email}
           className="col-span-1 block w-full h-full"
+          aria-label={`Email ${contact.email}`}
         >
           <GlassCard variant="violet" className="h-full">
             <h3 className="text-xl  capitalize font-bold mb-2">Email</h3>
@@ -35,6 +35,7 @@ export default function ContactSection() {
           target="_blank"
           rel="noopener noreferrer"
           className="col-span-1 block w-full h-full"
+          aria-label={`Visit LinkedIn profile: @${contact.linkedin.username}`}
         >
           <GlassCard variant="violet" className="h-full">
             <h3 className="text-xl  capitalize font-bold mb-2">LinkedIn</h3>
@@ -46,6 +47,7 @@ export default function ContactSection() {
           target="_blank"
           rel="noopener noreferrer"
           className="col-span-1 block w-full h-full"
+          aria-label={`Visit GitHub profile: @${contact.github.username}`}
         >
           <GlassCard variant="violet" className="h-full">
             <h3 className="text-xl  capitalize font-bold mb-2">GitHub</h3>
@@ -53,6 +55,6 @@ export default function ContactSection() {
           </GlassCard>
         </Link>
       </div>
-    </div>
+    </section>
   );
 }

@@ -1,28 +1,24 @@
 import { ReactNode } from "react";
 import { ColorVariant } from "./Common";
 
-export interface GlassEffectProps {
-  className?: string;
+export interface GlassEffectProps extends React.HTMLAttributes<HTMLDivElement> {
   children: ReactNode;
   variant?: ColorVariant;
-  onClick?: (e: React.MouseEvent<HTMLDivElement>) => void;
 }
 
-export interface GlassCardProps {
+export interface GlassCardProps extends React.HTMLAttributes<HTMLDivElement> {
   variant?: ColorVariant;
   children: React.ReactNode;
-  className?: string;
-  onClick?: (e: React.MouseEvent) => void;
-  hoverable?: boolean; 
+  hoverable?: boolean;
 }
 
-export interface GlassButtonProps {
+export interface GlassButtonProps extends React.HTMLAttributes<HTMLDivElement> {
   variant?: ColorVariant;
   children?: React.ReactNode;
-  onClick?: (e: React.MouseEvent) => void;
-  className?: string;
   size?: "sm" | "md" | "lg";
   fullWidth?: boolean;
-  responseive?: boolean;
+  responsive?: boolean;
   disabled?: boolean;
+  hoverable?: boolean;
+  cursorable?: boolean;
 }
