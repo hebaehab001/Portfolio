@@ -11,65 +11,113 @@
     {
       "id": 1,
       "name": "Fresh Cart",
-      "image": "/FreshCart.jpg",
+      "image": "/projects/FreshCart.jpg",
       "moreDetails": {
         "technology": [
           "Next.js",
-          "React.js",
-          "NextAuth",
-          "React Query",
+          "TypeScript",
+          "NextAuth.js",
+          "JWT bcrypt",
           "Context API",
-          "Axios",
           "React Hook Form",
           "Tailwind CSS",
           "Shadcn UI"
         ],
         "description": [
-          "E-commerce platform built with modern technologies",
-          "Implemented user authentication and cart management",
-          "Responsive design with Tailwind CSS",
-          "Real-time updates with React Query"
+          "Developed responsive product catalog with category/brand filtering and real-time cart management using React and Tailwind CSS",
+          "Integrated NextAuth for OAuth-based user authentication and session management",
+          "Built checkout flow with Stripe payment API integration (online & cash payment options)",
+          "Implemented complete reviews feature with CRUD operations using Next.js server actions and JWT-based user identification",
+          "Migrated codebase to TypeScript for improved type safety and maintainability",
+          "Consumed Route Academy REST API for products, orders, and user data; handled API errors and loading states",
+          "Organized code with modular API layer, custom hooks, and Zod schema validation"
         ],
         "freelance": false,
-        "team": true,
+        "team": false,
         "repo": "https://github.com/hebaehab001/Fresh_Cart",
-        "live": "https://fresh-cart-seven-drab.vercel.app/"
+        "live": "https://freshcart-ecommerce-route.vercel.app/"
       }
     },
     {
       "id": 2,
-      "name": "Project 2",
-      "image": "/FreshCart.jpg",
+      "name": "Ecosphere",
+      "image": "/projects/EcoSphere.jpg",
       "moreDetails": {
-        "technology": ["React", "TypeScript", "Node.js", "MongoDB"],
-        "description": [
-          "Full-stack application with real-time features",
-          "Backend API with Node.js and Express",
-          "Database management with MongoDB",
-          "Advanced state management"
+        "technology": [
+          "Next.js (App Router)",
+          "TypeScript",
+          "Tailwind CSS",
+          "shadcn/ui",
+          "Radix UI",
+          "Framer Motion",
+          "Redux Toolkit",
+          "NextAuth.js",
+          "JWT",
+          "bcrypt",
+          "TSyringe",
+          "MongoDB"
         ],
-        "freelance": true,
+        "description": [
+          "Built a scalable platform promoting sustainable living through eco-products, events, and recycling.",
+          "Implemented secure authentication (JWT/NextAuth.js), shopping cart, favorites, and event participation.",
+          "Integrated AI assistant for eco-tips and gamified features to boost user engagement.",
+          "Developed multi-tenant authentication system supporting 4 user roles (end-users, shop owners, organizers, recycling agents) with JWT tokens and bcrypt password hashing.",
+          "Developed responsive, modern UI with dark/light mode using Tailwind CSS, Radix UI, and Framer Motion."
+        ],
+        "freelance": false,
         "team": true,
-        "repo": "https://github.com/hebaehab001/project2",
-        "live": "https://project2-demo.vercel.app/"
+        "repo": "https://github.com/hebaehab001/EcoSphere",
+        "live": "https://ecosphere-iti.vercel.app/"
       }
     },
     {
       "id": 3,
-      "name": "Project 3",
-      "image": "/FreshCart.jpg",
+      "name": "Tafra",
+      "image": "/projects/Tafra.jpg",
       "moreDetails": {
-        "technology": ["Vue.js", "Firebase", "Tailwind CSS"],
+        "technology": ["HTML", "CSS", "JavaScript", "Bootstrap"],
         "description": [
-          "Interactive dashboard application",
-          "Real-time data synchronization",
-          "Responsive UI design",
-          "Cloud-based infrastructure"
+          "Built landing page for educational game platform from designer mockups.",
+          "Implemented user authentication with localStorage and functional shopping cart.",
+          "Delivered pixel-perfect UI/UX implementation based on client design specifications."
         ],
         "freelance": true,
         "team": false,
-        "repo": "https://github.com/hebaehab001/project3",
-        "live": "https://project3-demo.vercel.app/"
+        "repo": "https://github.com/hebaehab001/Tafra",
+        "live": "https://tafra-freelance.vercel.app/"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Weather App",
+      "image": "/projects/Weather.jpg",
+      "moreDetails": {
+        "technology": ["HTML", "CSS", "JavaScript"],
+        "description": [
+          "Developed a real-time weather website. Integrated a weather API for location-based searches."
+        ],
+        "freelance": false,
+        "team": false,
+        "repo": "https://github.com/hebaehab001/Weather_App",
+        "live": "https://weather-app-route.vercel.app/"
+      }
+    },
+    {
+      "id": 5,
+      "name": "ToDo Calendar",
+      "image": "/projects/ToDo Dasboard.jpg",
+      "moreDetails": {
+        "technology": ["HTML", "CSS", "JavaScript"],
+        "description":[
+          "Developed a dashboard with a to-do list feature that uses a calendar to add tasks on specific days.",
+          "Secure login and signup: Protect your data and access your dashboard anytime, anywhere.",
+          "Calendar-based to-do list: Easily schedule tasks for specific days.",
+          "Intuitive interface: Simple and easy to use."
+        ],
+        "freelance": false,
+        "team": false,
+        "repo": "https://github.com/hebaehab001/ToDo-Calendar",
+        "live": "https://todo-calendar-depi.vercel.app/"
       }
     }
   ],
@@ -137,7 +185,10 @@
       "duration": "Oct 2025 – Jan 2026",
       "moreDetails": {
         "description": [
-          "Focused on building responsive user interfaces and improving user experience. Collaborated with design teams to implement pixel-perfect designs."
+          "Migrated company website from Vue.js to Next.js to improve SEO for course marketing; rebuilt from scratch with improved UI/UX, responsive design, and reorganized sections prioritizing course enrollment call-to-action.",
+          "Built responsive course catalog with filtering, course details pages, and sticky enrollment forms displaying available time slots and branch/online options.",
+          "Integrated backend APIs for courses, instructors, testimonials, and customer enrollment submission; implemented payment validation and error handling.",
+          "Added dark/light theme toggle for improved user experience."
         ]
       }
     }
@@ -149,12 +200,7 @@
       "company": "Information Technology Institute (ITI)",
       "role": "Full Stack Web Developmnent Using MEARN Track",
       "duration": "Jul 2025 – Nov 2025",
-      "certificate": "https://drive.google.com/file/d/1tfJV3HbwMdrzxfzWGl2VZ1PnjUWQ3Ex4/view?usp=sharing",
-      "moreDetails": {
-        "description": [
-          "Comprehensive course covering modern frontend development techniques and best practices."
-        ]
-      }
+      "certificate": "https://drive.google.com/file/d/1tfJV3HbwMdrzxfzWGl2VZ1PnjUWQ3Ex4/view?usp=sharing"
     },
     {
       "id": 2,
@@ -162,12 +208,7 @@
       "company": "Route",
       "role": "Frontend Developer",
       "duration": "Mar 2025 – Sep 2025",
-      "certificate": "https://drive.google.com/file/d/13rO9dG31CAbuyI1EGjsa_nQesVFgp7LD/view?usp=sharing",
-      "moreDetails": {
-        "description": [
-          "Comprehensive course covering modern frontend development techniques and best practices."
-        ]
-      }
+      "certificate": "https://drive.google.com/file/d/1PLaAUKFQxWD56bT8hVog9k95Z46OOKnz/view?usp=sharing"
     },
     {
       "id": 3,
@@ -175,12 +216,7 @@
       "company": "EFE | AMIT Learning",
       "role": "Full Stack Web Developmnent Using MEARN Track",
       "duration": "Mar 2025 – May 2025",
-      "certificate": "https://drive.google.com/file/d/1kY2HObCMKNuqadGxLutq7NHfFR0-t7Ai/view?usp=sharing",
-      "moreDetails": {
-        "description": [
-          "Comprehensive course covering modern frontend development techniques and best practices."
-        ]
-      }
+      "certificate": "https://drive.google.com/file/d/1kY2HObCMKNuqadGxLutq7NHfFR0-t7Ai/view?usp=sharing"
     },
     {
       "id": 4,
@@ -188,24 +224,14 @@
       "company": "Digital Egypt Pioneers Initiative (DEPI)  | EUI",
       "role": "Software Development - Angular Frontend Web Developer",
       "duration": "Apr 2024 – Oct 2024",
-      "certificate": "https://drive.google.com/file/d/1cD8dT1mGt4iZm3RH8KyADyNe6QDXg_kL/view?usp=sharing",
-      "moreDetails": {
-        "description": [
-          "Comprehensive course covering modern frontend development techniques and best practices."
-        ]
-      }
+      "certificate": "https://drive.google.com/file/d/1cD8dT1mGt4iZm3RH8KyADyNe6QDXg_kL/view?usp=sharing"
     },
     {
       "id": 5,
       "companyImage": "/company/SINOTHARWA.png",
       "company": "SINOTHARWA company",
       "role": "IT Internship",
-      "duration": "Aug 2022 – Sep 2022",
-      "moreDetails": {
-        "description": [
-          "Comprehensive course covering modern frontend development techniques and best practices."
-        ]
-      }
+      "duration": "Aug 2022 – Sep 2022"
     },
     {
       "id": 6,
@@ -213,12 +239,7 @@
       "company": "Egypt FWD",
       "role": "The Web Development Challenger track",
       "duration": "Nov 2020",
-      "certificate": "https://drive.google.com/file/d/1MtPrnjTbtTOJrqfbRh1nn4_epk5z64CX/view?usp=sharing",
-      "moreDetails": {
-        "description": [
-          "Comprehensive course covering modern frontend development techniques and best practices."
-        ]
-      }
+      "certificate": "https://drive.google.com/file/d/1MtPrnjTbtTOJrqfbRh1nn4_epk5z64CX/view?usp=sharing"
     }
   ],
   "contact": {

@@ -27,8 +27,9 @@ export default function ExperienceSection({ myExperience }) {
                       responsive
                       btnTitle="More Details"
                       variant="blue"
+                      cardTitle={exp.role}
                     >
-                      <PopUpDetails data={exp} variant="blue" />
+                      <PopUpDetails data={exp.moreDetails} variant="blue" />
                     </PopUp>
                   )}
                   {exp.certificate && (
@@ -72,8 +73,9 @@ export default function ExperienceSection({ myExperience }) {
                       responsive
                       btnTitle="More Details"
                       variant="blue"
+                      cardTitle={exp.role}
                     >
-                      <PopUpDetails data={exp} variant="blue" />
+                      <PopUpDetails data={exp.moreDetails} variant="blue" />
                     </PopUp>
                   )}
                   {exp.certificate && (

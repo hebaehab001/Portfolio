@@ -27,8 +27,9 @@ export default function CoursesSection({ courses }) {
                       responsive
                       btnTitle="More Details"
                       variant="blue"
+                      cardTitle={course.role}
                     >
-                      <PopUpDetails data={course} variant="blue" />
+                      <PopUpDetails data={course.moreDetails} variant="blue" />
                     </PopUp>
                   )}
                   {course.certificate && (
@@ -72,8 +73,9 @@ export default function CoursesSection({ courses }) {
                       responsive
                       btnTitle="More Details"
                       variant="blue"
+                      cardTitle={course.role}
                     >
-                      <PopUpDetails data={course} variant="blue" />
+                      <PopUpDetails data={course.moreDetails} variant="blue" />
                     </PopUp>
                   )}
                   {course.certificate && (
